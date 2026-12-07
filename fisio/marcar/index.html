@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Marcar consulta · AQL Fisio</title><link rel="stylesheet" href="booking.css"><script defer src="booking.js"></script></head>
+<body><main><header><small id="clinic"></small><h1>Marcar consulta</h1><p>A receção confirma o pedido depois de receber os seus dados.</p></header>
+<p id="demo" hidden>Demonstração com serviços, profissionais e horários fictícios. O pedido é simulado.</p>
+<ol aria-label="Etapas"><li>Serviço</li><li>Horário</li><li>Contacto</li></ol>
+<form><section><h2>Que serviço procura?</h2><label>Serviço<select id="service" required></select></label><label>Profissional<select id="person" required></select></label></section>
+<section hidden><h2>Quando pretende vir?</h2><label>Dia da consulta<input id="date" type="date" required></label><fieldset><legend>Horários disponíveis</legend><div id="times"></div></fieldset></section>
+<section hidden><h2>Como podemos contactá-lo?</h2><p id="summary"></p><label>Nome<input id="name" autocomplete="name" maxlength="150" required></label><label>Telefone<input id="phone" type="tel" autocomplete="tel" minlength="6" maxlength="30" required></label></section>
+<p id="status" role="status"></p><footer><button type="button" id="back" hidden>Voltar</button><button type="submit" id="next">Continuar</button></footer></form>
+<section id="success" hidden><h2>Pedido recebido</h2><p></p></section><aside>AQL Fisio</aside></main></body></html>

@@ -1,0 +1,97 @@
+<!doctype html><html lang="pt-PT"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Referência da API · AQL Health Platform</title>
+<link rel="canonical" href="https://aqlapps.com/developers/">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;color:#142e36;font:16px/1.6 Inter,system-ui,sans-serif}header{border-bottom:1px solid #d6e5e6;padding:16px max(5vw,24px);display:flex;align-items:center;gap:24px}header b{font-size:21px;letter-spacing:-1px}a{color:#006e72}header a{text-decoration:none;color:inherit}.layout{max-width:1180px;margin:auto;padding:40px 5%;display:grid;grid-template-columns:190px minmax(0,1fr);gap:6%}nav{position:sticky;top:24px;align-self:start}nav a{display:block;padding:5px 0}main{max-width:790px}h1{font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.05em;margin:12px 0}h2{font-size:26px;letter-spacing:-.035em;margin:0 0 8px}section{border-top:1px solid #dae7e8;margin-top:30px;padding-top:26px}pre{padding:18px;background:#102e36;color:#d4faf3;border-radius:10px;overflow:auto;line-height:1.6;font-size:13px}code{overflow-wrap:anywhere}small,strong{color:#126766}button{cursor:pointer;border:1px solid #b5cdcd;border-radius:6px;background:white;padding:5px 10px;color:#234}.bar{display:flex;align-items:center;justify-content:space-between}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid #dae7e8}@media(max-width:720px){.layout{display:block;padding-top:16px}nav{position:static;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-bottom:26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><a href="/"><b>AQL APPS</b></a><span>Programadores</span></header>
+<div class="layout"><nav aria-label="Nesta página"><a href="#playground">Playground</a><a href="#auth">Autenticação</a><a href="#services">Serviços</a><a href="#availability">Horários disponíveis</a><a href="#booking">Pedidos de marcação</a><a href="#errors">Erros</a></nav><main><small>AQL Health Platform · API v1</small><h1>Referência da API</h1><p>Integre as marcações do AQL Fisio no site da sua clínica. Escolha um serviço e um profissional, consulte a agenda e envie o pedido à receção.</p>
+<section id="playground"><h2>Playground</h2><p>Experimente as três operações com uma agenda fictícia. Os pedidos ficam apenas nesta página enquanto estiver aberta.</p>
+<form id="sandbox-form"><label>Operação <select id="operation"><option value="services">GET /services</option><option value="availability">GET /availability</option><option value="booking-requests">POST /booking-requests</option></select></label>
+<label id="date-field" hidden>Data <input id="sandbox-date" type="date"></label>
+<label id="time-field" hidden>Hora <input id="sandbox-time" type="time" value="09:00"></label>
+<button type="submit">Executar exemplo</button></form>
+<div id="sandbox-result" hidden><h3>Pedido simulado</h3><pre id="sandbox-request"></pre><h3>Resposta simulada</h3><pre id="sandbox-response" aria-live="polite"></pre></div>
+</section>
+<style>
+#sandbox-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 156px 112px;
+  align-items: end;
+  gap: 16px;
+  padding: 20px;
+  margin-top: 20px;
+  background: #f5f9f9;
+  border: 1px solid #d6e5e6;
+  border-radius: 12px;
+}
+#sandbox-form label:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+}
+#sandbox-form select,
+#sandbox-form input,
+#sandbox-form button {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  margin: 0;
+  border: 1px solid #a9bdc0;
+  border-radius: 8px;
+  padding: 0 12px;
+  font: 500 14px/normal Inter, system-ui, sans-serif;
+  color: #142e36;
+  background-color: white;
+}
+#sandbox-form select {
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%2340656a' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+}
+#sandbox-form input::-webkit-date-and-time-value { text-align: left; }
+#sandbox-form :is(select, input, button):focus-visible {
+  outline: 3px solid #76cbce;
+  outline-offset: 3px;
+}
+#sandbox-form button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  width: auto;
+  padding: 0 20px;
+  border-color: #09676c;
+  background: #09676c;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color .15s;
+}
+#sandbox-form button:hover { background: #075357; }
+@media (max-width: 700px) {
+  #sandbox-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 16px; }
+  #sandbox-form label:first-child { grid-column: 1 / -1; }
+  #sandbox-form button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #sandbox-form button { transition: none; }
+}
+</style>
+<script defer src="./playground.js"></script>
+<section id="auth"><h2>Autenticação</h2><p>Peça à AQL uma chave para a sua clínica e indique os serviços e profissionais que pretende disponibilizar. Se pretende incluir todos, escreva «Todos os serviços ativos» e «Todos os profissionais disponíveis para marcação online» no pedido. A AQL associa à chave os profissionais que prestam cada serviço. Para alterar o catálogo do botão do website, abra Clínica → Integrações → Gerir serviços e profissionais e guarde a seleção. O código instalado no site continua válido. Para alterar as permissões da chave privada da API, contacte a AQL. Guarde a chave no servidor da integração. Nos exemplos, defina <code>AQL_KEY</code> com essa chave e <code>BASE</code> com o endereço abaixo.</p><pre>https://djeijlkqypvaznmlvtxe.supabase.co/functions/v1/server/health/v1</pre></section>
+<section id="services"><h2>Listar serviços</h2><strong>GET</strong> <code>/services</code><p>A resposta inclui a duração em minutos e os profissionais disponíveis por serviço. Use os identificadores devolvidos nas chamadas seguintes.</p><pre>curl "$BASE/services" -H "X-AQL-Key: $AQL_KEY"</pre><pre>{"services":[{"id":"svc1","name":"Fisioterapia","duration":45,
+ "professionals":[{"id":"prof1","name":"Ana Silva"}]}]}</pre></section>
+<section id="availability"><h2>Consultar horários disponíveis</h2><strong>GET</strong> <code>/availability</code><p>Indique o serviço, o profissional e uma data no formato AAAA-MM-DD. As horas correspondem ao fuso de Lisboa. Uma lista vazia indica que o dia não tem horários disponíveis para essa seleção.</p><pre>curl "$BASE/availability?serviceId=svc1&amp;professionalId=prof1&amp;date=2027-01-11" \
+  -H "X-AQL-Key: $AQL_KEY"</pre><pre>{"date":"2027-01-11","times":["09:00","10:30"]}</pre></section>
+<section id="booking"><h2>Submeter pedido de marcação</h2><strong>POST</strong> <code>/booking-requests</code><p>Envie os identificadores, a data e uma das horas disponíveis, juntamente com o nome e telefone do utente. A agenda verifica novamente o horário. O código 201 indica que o pedido aguarda confirmação da clínica.</p><pre>curl "$BASE/booking-requests" -H "X-AQL-Key: $AQL_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"serviceId":"svc1","professionalId":"prof1",
+       "date":"2027-01-11","time":"09:00",
+       "name":"Utente Exemplo","phone":"+351910000000"}'</pre><pre>{"id":"1ac02b32-a066-4e31-b344-94adba61ec8a","status":"pending"}</pre></section>
+<section id="errors"><h2>Erros</h2><table><tr><th>HTTP</th><th>Como proceder</th></tr><tr><td>400</td><td>Verifique os campos enviados.</td></tr><tr><td>401 / 403</td><td>Confirme a chave e a ativação da clínica.</td></tr><tr><td>404</td><td>Atualize a lista de serviços e profissionais.</td></tr><tr><td>409</td><td>Volte a consultar os horários disponíveis.</td></tr><tr><td>503</td><td>Se já enviou um pedido, confirme a receção na clínica antes de o repetir.</td></tr></table></section></main></div>
+<script>for(const pre of document.querySelectorAll('pre')){if(!pre.textContent.startsWith('curl'))continue;const bar=document.createElement('div');bar.className='bar';bar.textContent='Exemplo cURL';const btn=document.createElement('button');btn.textContent='Copiar';btn.onclick=async()=>{try{await navigator.clipboard.writeText(pre.textContent);btn.textContent='Copiado'}catch{btn.textContent='Selecione o exemplo para copiar'}};bar.append(btn);pre.before(bar)}</script></html>
