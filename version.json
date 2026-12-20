@@ -1,12 +1,23 @@
 {
-  "buildId": "2026-12-20T10:17:33.321Z",
+  "buildId": "2026-12-20T10:39:11.424Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.571",
+    "fisio": "1.15.572",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
   "fisioSpanishReleases": [
+    {
+      "version": "1.15.566",
+      "date": "17 dezembro 2026",
+      "title": "Dictado Clínico: mapa corporal y revisión",
+      "changes": [
+        {
+          "type": "Melhoria",
+          "text": "El Dictado propone puntos y síntomas para su confirmación. Incluye ajustes en la zona inguinal y las manos."
+        }
+      ]
+    },
     {
       "version": "1.15.566",
       "date": "17 dezembro 2026",
@@ -223,21 +234,21 @@
           "text": "La captura empieza cuando el idioma está listo. Al revisar el SOAP, puedes consultar la transcripción original."
         }
       ]
-    },
-    {
-      "version": "1.15.503",
-      "date": "6 dezembro 2026",
-      "title": "Lia y transcripción por voz",
-      "changes": [
-        {
-          "type": "Melhoria",
-          "text": "Lia se abre en el centro y muestra las palabras recientes. En la transcripción de la sesión, puedes pausar para revisar el texto o reanudar la captura."
-        }
-      ]
     }
   ],
   "releases": {
     "fisio": [
+      {
+        "version": "1.15.572",
+        "date": "20 dezembro 2026",
+        "title": "Ditado Clínico: mapa corporal e revisão",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "O Ditado propõe pontos e sintomas no mapa corporal para confirmação. Inclui correções da localização inguinal e das mãos."
+          }
+        ]
+      },
       {
         "version": "1.15.571",
         "date": "20 dezembro 2026",
@@ -460,17 +471,6 @@
           {
             "type": "Correção",
             "text": "O contorno da fotografia ou das iniciais aparece completo no menu lateral."
-          }
-        ]
-      },
-      {
-        "version": "1.15.538",
-        "date": "8 dezembro 2026",
-        "title": "Utilizações de imagens na galeria",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "Uma fotografia por grupo, com pesquisa de utentes e cartões que abrem a sessão correspondente."
           }
         ]
       }
