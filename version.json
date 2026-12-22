@@ -1,8 +1,8 @@
 {
-  "buildId": "2026-12-22T14:50:04.054Z",
+  "buildId": "2026-12-22T14:53:55.994Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.577",
+    "fisio": "1.15.578",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
@@ -239,6 +239,17 @@
   "releases": {
     "fisio": [
       {
+        "version": "1.15.578",
+        "date": "22 dezembro 2026",
+        "title": "Adesão comercial modular",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "Configure um plano ou ajuste um pack e confirme as condições comerciais antes do pagamento."
+          }
+        ]
+      },
+      {
         "version": "1.15.577",
         "date": "22 dezembro 2026",
         "title": "Catálogo comercial central",
@@ -460,17 +471,6 @@
           {
             "type": "Novidade",
             "text": "O Suporte pode aprovar a integração pelo ID da clínica. O proprietário gera a chave em Integrações."
-          }
-        ]
-      },
-      {
-        "version": "1.15.544",
-        "date": "10 dezembro 2026",
-        "title": "Exercícios prescritos na sessão clínica",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "O menu Exercícios mostra a contagem e permite consultar os exercícios prescritos sem sair da sessão."
           }
         ]
       }
