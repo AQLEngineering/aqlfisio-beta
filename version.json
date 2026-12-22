@@ -1,56 +1,12 @@
 {
-  "buildId": "2026-12-20T11:17:59.133Z",
+  "buildId": "2026-12-22T12:11:43.342Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.574",
+    "fisio": "1.15.575",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
   "fisioSpanishReleases": [
-    {
-      "version": "1.15.574",
-      "date": "20 dezembro 2026",
-      "title": "Mover puntos del mapa corporal",
-      "changes": [
-        {
-          "type": "Melhoria",
-          "text": "Haz clic para editar o arrastra para mover un punto, con ratón o toque."
-        }
-      ]
-    },
-    {
-      "version": "1.15.573",
-      "date": "20 dezembro 2026",
-      "title": "Límites de la demo sin conexión",
-      "changes": [
-        {
-          "type": "Melhoria",
-          "text": "El uso de la demo no consume créditos de la clínica."
-        }
-      ]
-    },
-    {
-      "version": "1.15.566",
-      "date": "17 dezembro 2026",
-      "title": "Dictado Clínico: mapa corporal y revisión",
-      "changes": [
-        {
-          "type": "Melhoria",
-          "text": "El Dictado propone puntos y síntomas para su confirmación. Incluye ajustes en la zona inguinal y las manos."
-        }
-      ]
-    },
-    {
-      "version": "1.15.566",
-      "date": "17 dezembro 2026",
-      "title": "Dictado Clínico LIA en Beta",
-      "changes": [
-        {
-          "type": "Melhoria",
-          "text": "Cada análisis SOAP completado consume un crédito. El dictado y la demo no descuentan créditos."
-        }
-      ]
-    },
     {
       "version": "1.15.566",
       "date": "17 dezembro 2026",
@@ -256,10 +212,43 @@
           "text": "La captura empieza cuando el idioma está listo. Al revisar el SOAP, puedes consultar la transcripción original."
         }
       ]
+    },
+    {
+      "version": "1.15.503",
+      "date": "6 dezembro 2026",
+      "title": "Lia y transcripción por voz",
+      "changes": [
+        {
+          "type": "Melhoria",
+          "text": "Lia se abre en el centro y muestra las palabras recientes. En la transcripción de la sesión, puedes pausar para revisar el texto o reanudar la captura."
+        }
+      ]
+    },
+    {
+      "version": "1.15.502",
+      "date": "6 dezembro 2026",
+      "title": "Adjuntos de los episodios clínicos",
+      "changes": [
+        {
+          "type": "Novidade",
+          "text": "Carga o vincula documentos e imágenes al crear o editar un episodio y consulta los adjuntos en su tarjeta."
+        }
+      ]
     }
   ],
   "releases": {
     "fisio": [
+      {
+        "version": "1.15.575",
+        "date": "22 dezembro 2026",
+        "title": "Entrada do AQL Fisio",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "A entrada de clientes deixa de mostrar o acesso administrativo interno."
+          }
+        ]
+      },
       {
         "version": "1.15.574",
         "date": "20 dezembro 2026",
@@ -267,7 +256,7 @@
         "changes": [
           {
             "type": "Melhoria",
-            "text": "Clica para editar ou arrasta para mover o ponto, com rato ou toque."
+            "text": "Um clique abre os detalhes. Arrastar move o ponto, com rato ou toque, sem abrir a edição."
           }
         ]
       },
@@ -278,7 +267,7 @@
         "changes": [
           {
             "type": "Melhoria",
-            "text": "O uso da demonstração não debita créditos da clínica."
+            "text": "A demo tem limites próprios de utilização, sem debitar clínicas."
           }
         ]
       },
@@ -290,17 +279,6 @@
           {
             "type": "Melhoria",
             "text": "O Ditado propõe pontos e sintomas no mapa corporal para confirmação. Inclui correções da localização inguinal e das mãos."
-          }
-        ]
-      },
-      {
-        "version": "1.15.571",
-        "date": "20 dezembro 2026",
-        "title": "Ditado Clínico LIA na Beta",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "A análise SOAP concluída consome um crédito. O ditado e a demo não debitam créditos."
           }
         ]
       },
@@ -493,28 +471,6 @@
           {
             "type": "Melhoria",
             "text": "Abra Ditar com a LIA junto a Notas / SOAP e reveja o rascunho antes de o guardar."
-          }
-        ]
-      },
-      {
-        "version": "1.15.540",
-        "date": "8 dezembro 2026",
-        "title": "Atualizações no cabeçalho",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "O botão Atualizar aplicação mantém-se no cabeçalho, mesmo quando o menu lateral é recolhido."
-          }
-        ]
-      },
-      {
-        "version": "1.15.539",
-        "date": "8 dezembro 2026",
-        "title": "Avatar no menu lateral",
-        "changes": [
-          {
-            "type": "Correção",
-            "text": "O contorno da fotografia ou das iniciais aparece completo no menu lateral."
           }
         ]
       }
