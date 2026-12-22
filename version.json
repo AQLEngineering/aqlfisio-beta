@@ -1,8 +1,8 @@
 {
-  "buildId": "2026-12-22T12:11:43.342Z",
+  "buildId": "2026-12-22T14:19:03.587Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.575",
+    "fisio": "1.15.576",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
@@ -239,6 +239,17 @@
   "releases": {
     "fisio": [
       {
+        "version": "1.15.576",
+        "date": "22 dezembro 2026",
+        "title": "Validação comercial Beta",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "Pré-visualização do catálogo central e da configuração modular; contratos e pagamentos não são alterados."
+          }
+        ]
+      },
+      {
         "version": "1.15.575",
         "date": "22 dezembro 2026",
         "title": "Entrada do AQL Fisio",
@@ -460,17 +471,6 @@
           {
             "type": "Melhoria",
             "text": "No piloto, acrescente um aditamento ao SOAP em consultas realizadas através de Editar registo clínico."
-          }
-        ]
-      },
-      {
-        "version": "1.15.542",
-        "date": "8 dezembro 2026",
-        "title": "Ditado Clínico LIA",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "Abra Ditar com a LIA junto a Notas / SOAP e reveja o rascunho antes de o guardar."
           }
         ]
       }
