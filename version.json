@@ -1,8 +1,8 @@
 {
-  "buildId": "2026-12-22T14:19:03.587Z",
+  "buildId": "2026-12-22T14:50:04.054Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.576",
+    "fisio": "1.15.577",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
@@ -239,6 +239,17 @@
   "releases": {
     "fisio": [
       {
+        "version": "1.15.577",
+        "date": "22 dezembro 2026",
+        "title": "Catálogo comercial central",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "Preços, promoções, configuração modular e adesão com revisão explícita das condições."
+          }
+        ]
+      },
+      {
         "version": "1.15.576",
         "date": "22 dezembro 2026",
         "title": "Validação comercial Beta",
@@ -460,17 +471,6 @@
           {
             "type": "Melhoria",
             "text": "O menu Exercícios mostra a contagem e permite consultar os exercícios prescritos sem sair da sessão."
-          }
-        ]
-      },
-      {
-        "version": "1.15.543",
-        "date": "8 dezembro 2026",
-        "title": "Ditado em consultas realizadas",
-        "changes": [
-          {
-            "type": "Melhoria",
-            "text": "No piloto, acrescente um aditamento ao SOAP em consultas realizadas através de Editar registo clínico."
           }
         ]
       }
