@@ -1,8 +1,8 @@
 {
-  "buildId": "2026-12-22T14:53:55.994Z",
+  "buildId": "2026-12-22T15:27:12.646Z",
   "channel": "beta",
   "apps": {
-    "fisio": "1.15.578",
+    "fisio": "1.15.579",
     "tasks": "1.0.2",
     "visionLab": "1.0.94"
   },
@@ -239,6 +239,17 @@
   "releases": {
     "fisio": [
       {
+        "version": "1.15.579",
+        "date": "22 dezembro 2026",
+        "title": "Simulação de plano em telemóvel",
+        "changes": [
+          {
+            "type": "Melhoria",
+            "text": "O configurador apresenta uma navegação adaptada aos ecrãs pequenos, sem comprimir a indicação do passo nem os botões."
+          }
+        ]
+      },
+      {
         "version": "1.15.578",
         "date": "22 dezembro 2026",
         "title": "Adesão comercial modular",
@@ -460,17 +471,6 @@
           {
             "type": "Correção",
             "text": "A entrada da aplicação tem uma saída clara para o site AQL Fisio e a seta do navegador mantém o seu comportamento normal."
-          }
-        ]
-      },
-      {
-        "version": "1.15.545",
-        "date": "10 dezembro 2026",
-        "title": "Ativação de chaves de integração",
-        "changes": [
-          {
-            "type": "Novidade",
-            "text": "O Suporte pode aprovar a integração pelo ID da clínica. O proprietário gera a chave em Integrações."
           }
         ]
       }
