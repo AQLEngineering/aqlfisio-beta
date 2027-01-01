@@ -1,0 +1,1 @@
+.clinical-eva-scale{container-type:inline-size}.clinical-eva-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:4px}@container (min-width:284px) and (max-width:523.99px){.clinical-eva-numbers{grid-template-columns:repeat(6,minmax(44px,1fr))}}
